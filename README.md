@@ -7,7 +7,6 @@ I build practical AI tools and automations that save people real time. Right now
 - 🔧 Building full-stack apps with **FastAPI + Next.js** on **Azure SQL**
 - ⚙️ Automating business processes with **n8n** workflows
 - 🤖 Shipping applied AI tooling into real workflows
-- 🎓 Running AI literacy training for non-technical staff
 - 🎨 Designing interfaces in **Figma**, because good tools should also look good
 
 ---
@@ -27,8 +26,7 @@ I build practical AI tools and automations that save people real time. Right now
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Design**
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-
+![Figma] (https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ---
 
 ### 🚀 Featured projects
