@@ -1,4 +1,4 @@
-# Hi, I'm Jay 👋
+# Hi, I'm Jay 
 
 **AI Engineer** · Full-stack developer · Workflow automation · Sri Lanka 🇱🇰
 
