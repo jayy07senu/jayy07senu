@@ -26,7 +26,7 @@ I build practical AI tools and automations that save people real time. Right now
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Design**
-![Figma] (https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ---
 
 ### 🚀 Featured projects
